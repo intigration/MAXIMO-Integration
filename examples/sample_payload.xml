@@ -1,0 +1,8 @@
+<Envelope>
+  <Body>
+    <WorkOrder>
+      <woNum>12345</woNum>
+      <description>Example work order</description>
+    </WorkOrder>
+  </Body>
+</Envelope>
